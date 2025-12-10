@@ -1,0 +1,19 @@
+.toy-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    h1 {
+        margin-block: 0.5em;
+        font-size: 1.5rem;
+    }
+
+    p {
+        font-size: 1.2rem;
+        font-weight: bold;
+    }
+
+    span {
+        font-weight: initial;
+    }
+}

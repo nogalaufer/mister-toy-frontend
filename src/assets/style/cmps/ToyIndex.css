@@ -1,0 +1,14 @@
+.toy-index {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+
+    .loader-container {
+        justify-content: center;
+        flex: 1;
+    }
+
+    .add-toy {
+        padding-block: 0.5em;
+    }
+}

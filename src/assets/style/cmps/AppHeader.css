@@ -1,0 +1,46 @@
+.app-header {
+    padding: 1em;
+
+    background-color: var(--clr-brand1);
+    color: var(--clr-primary);
+
+    .logo {
+        font-family: libre, sans-serif;
+        font-size: 6rem;
+    }
+
+    nav {
+        margin-block-end: 1em;
+
+        a:first-of-type {
+            margin-inline-end: 0.5em;
+        }
+
+        a:not(:first-of-type) {
+            margin-inline: 0.5em;
+        }
+    }
+
+    .i18-wrapper {
+        margin-block-end: 1em;
+    }
+
+    .bottom p {
+        margin: 0 0.5em 0 0;
+    }
+}
+
+@media (max-width: 760px) {
+    .app-header .nav-wrapper {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .app-header .bottom {
+        flex-direction: column;
+    }
+
+    .app-header .logo {
+        margin-block-end: 0.2em;
+    }
+}
